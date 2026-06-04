@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+motor
+pymongo
+sentence-transformers
+spacy
+nltk
+rapidfuzz
+pyjwt
+pydantic
+python-dotenv
+pytest
